@@ -1,0 +1,75 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#0d1330"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#25D366" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#25D366" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#128C7E" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#128C7E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#25D366"/>
+      <stop offset="100%" stop-color="#128C7E"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="700" height="420" rx="0"/>
+    </clipPath>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#25D366" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="700" height="420" fill="url(#bgGrad)"/>
+    <rect width="700" height="420" fill="url(#grid)"/>
+    <circle cx="90" cy="70" r="190" fill="url(#blob1)"/>
+    <circle cx="620" cy="360" r="210" fill="url(#blob2)"/>
+
+    <!-- app window mockup -->
+    <g transform="translate(150,45)">
+      <rect x="0" y="0" width="400" height="330" rx="22" fill="#ffffff" opacity="0.98"/>
+      <!-- sidebar -->
+      <rect x="0" y="0" width="108" height="330" rx="22" fill="#0c1f18"/>
+      <rect x="0" y="0" width="54" height="330" fill="#0c1f18"/>
+      <rect x="26" y="34" width="56" height="10" rx="5" fill="url(#accentGrad)"/>
+      <rect x="26" y="66" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.55"/>
+      <rect x="26" y="90" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.4"/>
+      <rect x="26" y="114" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.4"/>
+      <rect x="26" y="138" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.25"/>
+      
+  <rect x="130" y="26" width="240" height="34" rx="12" fill="#101a3d"/>
+  <circle cx="150" cy="43" r="10" fill="url(#accentGrad)"/>
+  <rect x="168" y="36" width="90" height="8" rx="4" fill="#8fa6ff"/>
+  <rect x="168" y="48" width="60" height="6" rx="3" fill="#4a5b95"/>
+  <g>
+    <rect x="130" y="76" width="150" height="34" rx="14" fill="#eef2ff"/>
+    <rect x="146" y="88" width="118" height="9" rx="4.5" fill="#8792b8"/>
+    <rect x="220" y="120" width="150" height="34" rx="14" fill="url(#accentGrad)"/>
+    <rect x="236" y="132" width="118" height="9" rx="4.5" fill="#ffffff" opacity="0.9"/>
+    <rect x="130" y="164" width="180" height="34" rx="14" fill="#eef2ff"/>
+    <rect x="146" y="176" width="148" height="9" rx="4.5" fill="#8792b8"/>
+  </g>
+  <rect x="130" y="222" width="240" height="70" rx="14" fill="#f4f6ff"/>
+  <rect x="150" y="242" width="130" height="30" rx="8" fill="#ffffff"/>
+  <g transform="translate(158,250)">
+    <rect x="0" y="0" width="14" height="14" fill="#101a3d"/>
+    <rect x="18" y="0" width="4" height="4" fill="#101a3d"/>
+    <rect x="26" y="0" width="4" height="4" fill="#101a3d"/>
+    <rect x="0" y="18" width="4" height="4" fill="#101a3d"/>
+  </g>
+  <text x="200" y="262" font-family="Arial" font-size="9" fill="#4a5b95">Scan to chat</text>
+  <circle cx="326" cy="257" r="18" fill="url(#accentGrad)"/>
+
+    </g>
+
+    <!-- floating icon chip -->
+    <g transform="translate(514,64)">
+      <circle cx="0" cy="0" r="30" fill="#0c1f18" stroke="#25D366" stroke-opacity="0.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Raheel Shakeel | MERN Stack Developer</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='110' height='100' rx='20' fill='%233454d1'/><text x='50' y='70' font-size='50' text-anchor='middle' fill='white' font-family='Arial, sans-serif' font-weight='bold'>MR</text></svg>" />
+</head>
+<body>
+  <!-- Preloader - Enhanced UI/UX -->
+<div class="preloader" id="preloader">
+    <!-- Floating Particles Background -->
+    <div class="preloader-particles">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    
+    <!-- Logo -->
+    <div class="preloader-logo">MRS</div>
+    
+    <!-- Subtitle -->
+    <div class="preloader-subtitle" style="color: #7a44ef; font: size 20px; font-style:italic; text-decoration: solid;">100% client-focused work.</div>
+    
+    <!-- Progress Bar -->
+    <div class="preloader-bar-wrapper">
+        <div class="preloader-bar">
+            <span id="preloaderProgressBar"></span>
+        </div>
+        <div class="preloader-percent" id="preloaderPercent">0%</div>
+    </div>
+    
+    <!-- Loading Dots -->
+    <div class="preloader-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<!-- Cursor Spotlight -->
+<div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- Particles Background -->
+<div id="particles-js"></div>
+
+<!-- ============================================ -->
+<!-- SERVICES POPUP - COMPLETE UI/UX               -->
+<!-- ============================================ -->
+<div class="services-popup-overlay" id="servicesPopup">
+    <div class="services-popup">
+
+        <!-- Close Button -->
+        <button class="services-popup-close" id="servicesPopupClose" aria-label="Close popup">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- ===== HEADER ===== -->
+        <div class="services-popup-header">
+            <span class="popup-badge"><i class="fa-regular fa-star"></i> What I Offer</span>
+            <h2>My Services</h2>
+            <p>Transforming ideas into exceptional digital experiences with modern technologies.</p>
+        </div>
+
+        <!-- ===== SERVICES LIST ===== -->
+        <div class="services-list-wrapper">
+            <div class="services-list-title">
+                <i class="fa-solid fa-list-check"></i>
+                Services Provided
+                <span>(9+ Services)</span>
+            </div>
+
+            <ul class="services-list">
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Web Development</span>
+                        <span class="sub-text">HTML5, CSS3, JavaScript, React.js</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Search Engine Optimization (SEO)</span>
+                        <span class="sub-text">On-page, Off-page, Technical SEO</span>
+                    </span>
+                    <span class="list-status popular">Popular</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-bullhorn"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Digital Marketing</span>
+                        <span class="sub-text">Social Media, Email, Content Marketing</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-ad"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Advertising</span>
+                        <span class="sub-text">Google Ads, Social Media Ads, PPC</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Mobile App Development</span>
+                        <span class="sub-text">React Native, Flutter, iOS, Android</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-headset"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Customer Service</span>
+                        <span class="sub-text">Support, CRM, Client Management</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-pen-fancy"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">User Experience Design (UED)</span>
+                        <span class="sub-text">UI/UX, Wireframing, Prototyping</span>
+                    </span>
+                    <span class="list-status popular">Popular</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-palette"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Graphic Design</span>
+                        <span class="sub-text">Branding, Print, Digital Design</span>
+                    </span>
+                    <span class="list-status available">Available</span>
+                </li>
+                <li>
+                    <span class="list-icon"><i class="fa-solid fa-video"></i></span>
+                    <span class="list-text">
+                        <span class="main-text">Video Editing</span>
+                        <span class="sub-text">Editing, Motion Graphics, VFX</span>
+                    </span>
+                    <span class="list-status coming">Coming Soon</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- ===== SERVICES GRID ===== -->
+        <div class="services-grid">
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h4>Web Development</h4>
+                <p>Responsive websites &amp; web apps with modern frameworks</p>
+            </div>
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <h4>SEO Optimization</h4>
+                <p>Boost visibility &amp; rankings with proven SEO strategies</p>
+            </div>
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                <h4>Digital Marketing</h4>
+                <p>Drive traffic &amp; conversions with targeted campaigns</p>
+            </div>
+            <div class="service-item">
+                <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <h4>Mobile Apps</h4>
+                <p>Native &amp; cross-platform mobile app development</p>
+            </div>
+        </div>
+
+        <!-- ===== SOCIAL MEDIA SECTION ===== -->
+        <div class="services-popup-social">
+            <span class="social-label"><i class="fa-regular fa-share-from-square"></i> Connect With Me</span>
+            <div class="social-icons">
+                <a href="https://linkedin.com/in/raheel-shakeel-rana-509824266/" target="_blank" class="linkedin" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/muhammadraheelshakeel55" target="_blank" class="github" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://twitter.com/" target="_blank" class="twitter" aria-label="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://youtube.com/" target="_blank" class="youtube" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="https://instagram.com/" target="_blank" class="instagram" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com/" target="_blank" class="facebook" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://wa.me/923147473680" target="_blank" class="whatsapp" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="services-popup-footer">
+            <div class="popup-stats">
+                <span><strong>9+</strong> Services</span>
+                <span><strong>100%</strong> Satisfaction</span>
+                <span><strong>24/7</strong> Support</span>
+                <span><strong>⭐ 4.9</strong> Rating</span>
+            </div>
+            <a href="#contact" class="btn primary" id="popupContactBtn">
+                <i class="fa-solid fa-paper-plane"></i> Hire Me Now
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- Header - Complete Working Version -->
+
+<header>
+    <div class="header-container">
+        <!-- Logo - Matching Footer Style -->
+        <div class="logo">
+            <a href="#home" class="logo-link">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="100" height="100" rx="24" fill="url(#logoGrad)" />
+                        <text x="50" y="68" font-size="48" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="900">MR</text>
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="100" y2="100">
+                                <stop offset="0%" stop-color="#00d4ff" />
+                                <stop offset="100%" stop-color="#7c3aed" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="logo-ring"></div>
+                </div>
+                <div class="logo-text-wrapper">
+                    <span class="logo-text">Muhammad Raheel</span>
+                    <span class="logo-sub">Shakeel</span>
+                </div>
+            </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#home" class="active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="#about">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About</span>
+                </a></li>
+                <li><a href="#skills">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Skills</span>
+                </a></li>
+                <li><a href="#experience">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Experience</span>
+                </a></li>
+                <li><a href="#projects">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Projects</span>
+                </a></li>
+                <li><a href="#contact">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+            <a href="#contact" class="btn primary hire-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Hire Me</span>
+            </a>
+            <div class="theme-toggle" id="themeBtn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </div>
+            <div class="mobile-menu" id="mobileMenu" aria-label="Toggle Menu">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="header-progress" id="headerProgress"></div>
+</header>
+
+<!-- Mobile Navigation - Slide In -->
+<div class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+        <div class="mobile-logo">
+            <div class="logo-icon small">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="100" height="100" rx="24" fill="url(#mobileLogoGrad)" />
+                    <text x="50" y="68" font-size="48" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="900">MR</text>
+                    <defs>
+                        <linearGradient id="mobileLogoGrad" x1="0" y1="0" x2="100" y2="100">
+                            <stop offset="0%" stop-color="#00d4ff" />
+                            <stop offset="100%" stop-color="#7c3aed" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                
+            </div>
+            <span class="mobile-brand">Muhammad Raheel</span>
+            <button class="mobile-close" id="mobileClose" aria-label="Close Menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-divider"></div>
+    </div>
+    <ul>
+        <li><a href="#home" class="active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+        <li><a href="#about">
+            <i class="fa-solid fa-user"></i>
+            <span>About</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+        <li><a href="#skills">
+            <i class="fa-solid fa-code"></i>
+            <span>Skills</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+        <li><a href="#experience">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>Experience</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+        <li><a href="#projects">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>Projects</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+        <li><a href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+            <i class="fa-solid fa-chevron-right arrow"></i>
+        </a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+        <div class="mobile-social">
+            <a href="https://linkedin.com/in/raheel-shakeel-rana-509824266/" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/raheelshakeel953-a11y" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:raheelshakeel953@gmail.com" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+        </div>
+        <a href="#contact" class="btn primary mobile-hire">
+            <i class="fa-solid fa-paper-plane"></i> Hire Me
+        </a>
+    </div>
+</div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" data-aos="fade-up">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 hero-left" data-aos="fade-right" data-aos-delay="200">
+                    <div class="location"><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</div>
+                    <h1>Muhammad_Raheel<br />Shakeel</h1>
+                    <h3>MERN Stack Developer & Frontend specializing in <span id="typedRole">Static &amp; Responsive</span><span class="type-cursor">|</span></h3>
+                    <p>1+ years of experience building scalable web applications with HTML5, CSS3, JavaScript,PhP,MYSQL and modern technologies. Passionate about creating exceptional user experiences and robust backend solutions.</p>
+                    <div class="buttons">
+                        <a href="#contact" class="btn primary"><i class="fa-solid fa-envelope"></i> Get In Touch</a>
+                        <a href="./CV.pdf" class="btn outline" target="_blank"><i class="fa-solid fa-arrow-down"></i> Download CV</a>
+                        <a href="#projects" class="btn outline"><i class="fa-solid fa-code"></i> View Projects</a>
+                    </div>
+                    <div class="contact-info">
+                        <a href="https://linkedin.com/in/raheel-shakeel-rana-509824266/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/muhammadraheelshakeel55" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:raheelshakeel953@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                        <span class="copy-email" id="copyEmail" title="Click to copy email">raheelshakeel953@gmail.com</span>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-right" data-aos="fade-left" data-aos-delay="300">
+                    <div class="hero-visual">
+                        <div class="hero-glow"></div>
+                        <div class="hero-orbit-ring"></div>
+                        <div class="hero-dot-grid"></div>
+                        <div class="profile-circle">
+                            <img src="./profile.png" alt="Profile" />
+                            <div class="floating-icon react"><i class="fa-brands fa-react"></i></div>
+                            <div class="floating-icon rocket"><i class="fa-solid fa-rocket"></i></div>
+                            <div class="floating-icon code"><i class="fa-solid fa-code"></i></div>
+                        </div>
+                        <div class="hero-status-chip">
+                            <span class="status-dot available"></span> Available for Work
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" data-aos="fade-up">
+        <div class="container">
+            <div class="row g-4 stats">
+                <div class="col-md-3 col-6 stat" data-aos="zoom-in" data-aos-delay="100">
+                    <h2 data-count="1.5" data-suffix="+">0</h2>
+                    <p>Years Experience</p>
+                </div>
+                <div class="col-md-3 col-6 stat" data-aos="zoom-in" data-aos-delay="200">
+                    <h2 data-count="09+" data-suffix="+" data-pad="2">10+</h2>
+                    <p>Projects Done</p>
+                </div>
+                <div class="col-md-3 col-6 stat" data-aos="zoom-in" data-aos-delay="300">
+                    <h2 data-count="99" data-suffix="%">0</h2>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="col-md-3 col-6 stat" data-aos="zoom-in" data-aos-delay="400">
+                    <h2 data-count="10+" data-suffix="+">0</h2>
+                    <p>Technologies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ============================================ -->
+<!-- ABOUT SECTION - COMPLETE UI/UX               -->
+<!-- ============================================ -->
+<section id="about" data-aos="fade-up">
+    <div class="container">
+        <!-- Section Title -->
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>A passionate Full-Stack Developer with 1+ years of experience creating scalable web applications.</p>
+        </div>
+
+        <!-- ===== ABOUT GRID ===== -->
+        <div class="about-grid">
+
+            <!-- ===== LEFT SIDE - PROFESSIONAL SUMMARY ===== -->
+            <div class="about-summary" data-aos="fade-right" data-aos-delay="100">
+                <div class="summary-header">
+                    <div class="icon-box"><i class="fas fa-user"></i></div>
+                    <h3>Professional <span>Summary</span></h3>
+                </div>
+
+                <div class="summary-text">
+                    <p>I am a Full-Stack Developer with over <strong>1+ year</strong> of experience designing and implementing scalable web applications across Hospital Management System, e-commerce, real estate, and educational technology.</p>
+                    <p>My technical expertise spans the complete development lifecycle, from architecting APIs to creating responsive frontend interfaces.</p>
+                </div>
+
+                <!-- Education -->
+                <div class="education-block">
+                    <div class="edu-header">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4><span>Education</span></h4>
+                    </div>
+                    <div class="edu-details">
+                        <div class="edu-item">
+                            <span class="edu-degree">Bachelor of Science in Information Technology</span>
+                            <span class="edu-university">University of Education • 2023-2027</span>
+                            <span class="edu-cgpa">CGPA: 3.64/4.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== SUBJECTS - HIDDEN BY DEFAULT ===== -->
+                <div class="subjects-block" id="subjectsBlock">
+                    <div class="subjects-header">
+                        <i class="fas fa-book-open"></i>
+                        <h4><span>Key Subjects</span></h4>
+                    </div>
+
+                    <div class="subjects-tags">
+                  <h5><strong style="color: var(--accent);font-size: 15px;">Under "Supervisors of DR. Munawar-Hassain"</strong></h5><br>
+
+                        <span class="subject-tag">Web Development</span>
+                        <span class="subject-tag">Database Management</span>
+                        <span class="subject-tag">Data Structures</span>
+                        <span class="subject-tag">Algorithms</span>
+                        <span class="subject-tag">Software Engineering</span>
+                        <span class="subject-tag">Networking</span>
+                        <span class="subject-tag">Cybersecurity</span>
+                        <span class="subject-tag">Cloud Computing</span>
+                        <span class="subject-tag">AI &amp; ML</span>
+                        <span class="subject-tag">DevOps</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== RIGHT SIDE - CORE COMPETENCIES ===== -->
+            <div class="about-competencies" data-aos="fade-left" data-aos-delay="200">
+                <div class="comp-header">
+                    <div class="icon-box"><i class="fas fa-star"></i></div>
+                    <h3>Core <span>Competencies</span></h3>
+                </div>
+
+                <!-- Competencies Grid - 2x2 -->
+                <div class="competencies-grid">
+                    <!-- 1. Frontend Excellence -->
+                    <div class="competency-card" data-aos="flip-up" data-aos-delay="100">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <div class="card-content">
+                            <h4>Frontend Excellence</h4>
+                            <p>Expert in HTML5, CSS3, JavaScript, React.js and modern frameworks.</p>
+                        </div>
+                        <span class="card-badge expert">Expert</span>
+                    </div>
+
+                    <!-- 2. Backend Mastery -->
+                    <div class="competency-card" data-aos="flip-up" data-aos-delay="200">
+                        <div class="card-icon"><i class="fas fa-server"></i></div>
+                        <div class="card-content">
+                            <h4>Backend Mastery</h4>
+                            <p>Proficient in Node.js, Express.js, PHP, and RESTful APIs.</p>
+                        </div>
+                        <span class="card-badge pro">Pro</span>
+                    </div>
+
+                    <!-- 3. Database Mastery -->
+                    <div class="competency-card" data-aos="flip-up" data-aos-delay="300">
+                        <div class="card-icon"><i class="fas fa-database"></i></div>
+                        <div class="card-content">
+                            <h4>Database Mastery</h4>
+                            <p>Proficient in MySQL, MongoDB and Excel — database design, queries and optimization.</p>
+                        </div>
+                        <span class="card-badge advanced">Advanced</span>
+                    </div>
+
+                    <!-- 4. Responsive Design -->
+                    <div class="competency-card" data-aos="flip-up" data-aos-delay="400">
+                        <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="card-content">
+                            <h4>Responsive Design</h4>
+                            <p>Mobile-first designs that work perfectly on all devices using different medias.</p>
+                        </div>
+                        <span class="card-badge expert">Expert</span>
+                    </div>
+                </div>
+
+                <!-- ===== SERVICES SECTION ===== -->
+                <div class="about-services-wrapper" data-aos="fade-up" data-aos-delay="300">
+                    <div class="services-header">
+                        <div class="services-title">
+                            <i class="fa-solid fa-list-check"></i>
+                            Services I Provide
+                            <span>(9+ Services)</span>
+                        </div>
+                        <button class="see-all-btn" id="seeAllServicesBtn">
+                            See All <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="about-services-grid" id="aboutServicesGrid">
+                        <!-- Service 1 - Always Visible -->
+                        <div class="about-service-card" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="service-content">
+                                <h4>Web Development</h4>
+                                <p>HTML5, CSS3, Bootstrap, JS, React</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 2 - Always Visible -->
+                        <div class="about-service-card" data-aos="zoom-in" data-aos-delay="110">
+                            <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                            <div class="service-content">
+                                <h4>SEO Optimization</h4>
+                                <p>On-page, Technical SEO</p>
+                            </div>
+                            <span class="service-badge popular">Popular</span>
+                        </div>
+
+                        <!-- Service 3 - Always Visible -->
+                        <div class="about-service-card" data-aos="zoom-in" data-aos-delay="120">
+                            <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="service-content">
+                                <h4>Digital Marketing</h4>
+                                <p>Social, Email, Content</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 4 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="130">
+                            <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                            <div class="service-content">
+                                <h4>Mobile App Development</h4>
+                                <p>React Native, Flutter</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 5 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="140">
+                            <div class="service-icon"><i class="fa-solid fa-pen-fancy"></i></div>
+                            <div class="service-content">
+                                <h4>UX Design (UED)</h4>
+                                <p>UI/UX, Wireframing</p>
+                            </div>
+                            <span class="service-badge popular">Popular</span>
+                        </div>
+
+                        <!-- Service 6 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="150">
+                            <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+                            <div class="service-content">
+                                <h4>Graphic Design</h4>
+                                <p>Branding, Digital Design</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 7 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="160">
+                            <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+                            <div class="service-content">
+                                <h4>Customer Service</h4>
+                                <p>Support, CRM</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 8 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="170">
+                            <div class="service-icon"><i class="fa-solid fa-ad"></i></div>
+                            <div class="service-content">
+                                <h4>Advertising</h4>
+                                <p>Google Ads, PPC</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+
+                        <!-- Service 9 - Hidden -->
+                        <div class="about-service-card hidden-service" data-aos="zoom-in" data-aos-delay="180">
+                            <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+                            <div class="service-content">
+                                <h4>Video Editing</h4>
+                                <p>Editing, Motion Graphics</p>
+                            </div>
+                            <span class="service-badge available">Available</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+  <!-- ============================================ -->
+<!-- SKILLS SECTION - COMPLETE UI/UX               -->
+<!-- ============================================ -->
+<section id="skills" data-aos="fade-up">
+    <div class="container">
+        <!-- Section Title -->
+        <div class="section-title">
+            <h2>Technical Skills</h2>
+            <p>My technical expertise and proficiency levels.</p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-container">
+            <!-- Frontend -->
+            <div class="skill-category" data-aos="flip-left" data-aos-delay="100">
+                <h3><i class="fas fa-palette"></i> Frontend</h3>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML5</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">CSS3</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percentage">65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="65"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">React.js</span>
+                        <span class="skill-percentage">45%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="45"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-category" data-aos="flip-left" data-aos-delay="200">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">PHP</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Python</span>
+                        <span class="skill-percentage">60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="60"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Node.js</span>
+                        <span class="skill-percentage">50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="50"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Express.js</span>
+                        <span class="skill-percentage">35%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="35"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Database & Tools -->
+            <div class="skill-category" data-aos="flip-left" data-aos-delay="300">
+                <h3><i class="fas fa-database"></i> Database &amp; Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">MongoDB</span>
+                        <span class="skill-percentage">65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="65"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Git</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">Tailwind CSS</span>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">MySQL</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Icons Grid -->
+        <div class="tech-grid" data-aos="fade-up" data-aos-delay="200">
+            <div class="tech-item">
+                <i class="fab fa-html5"></i>
+                <h4>HTML5</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-css3-alt"></i>
+                <h4>CSS3</h4>
+            </div>
+             <div class="tech-item">
+                <i class="fab fa-bootstrap"></i>
+                <h4>Bootstrap</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-js"></i>
+                <h4>JavaScript</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-react"></i>
+                <h4>React</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-node"></i>
+                <h4>Node.js</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fas fa-database"></i>
+                <h4>MySql</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-git-alt"></i>
+                <h4>Git/Github</h4>
+            </div>
+            <div class="tech-item">
+                <i class="fab fa-bootstrap"></i>
+                <h4>PHP</h4>
+            </div>
+             <div class="tech-item">
+                <i class="fab fa-bootstrap"></i>
+                <h4>MongoDB</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Experience Section -->
+    <section id="experience" data-aos="fade-up">
+        <div class="container">
+            <div class="section-title">
+                <h2>Professional Experience</h2>
+                <p>My professional journey.</p>
+            </div>
+            <div class="experience-timeline">
+                <!-- Experience 1 -->
+                <div class="experience-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <h3>Full Stack Development</h3>
+                            <h4>CodeAlpha | Jan 2026 – Present</h4>
+                        </div>
+                        <div class="experience-date">Jan 2026 - Present</div>
+                    </div>
+                    <ul>
+                        <li>Developed a complete E-Commerce Website with user authentication, shopping cart, and order management</li>
+                        <li>Built a Social Media Platform featuring user profiles, posts, likes, comments, real-time interactions, and responsive UI</li>
+                        <li>Designed and developed a Company Task Management Application with project tracking, task assignment, team collaboration, progress monitoring, and role-based access control</li>
+                    </ul>
+                    <div class="experience-tech">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">Authentication</span>
+                        <span class="tech-tag">Real-time</span>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="experience-item experience-right" data-aos="fade-left" data-aos-delay="200">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <h3>Frontend MERN Developer</h3>
+                            <h4>Code Wise | Jan 2025</h4>
+                        </div>
+                        <div class="experience-date">Jan 2025</div>
+                    </div>
+                    <ul>
+                        <li>Developed responsive front-end interfaces for educational platforms with 15+ core modules</li>
+                        <li>Implemented micro front-end architecture for improved scalability and maintainability</li>
+                        <li>Engineered full-stack features using PHP and MySQL</li>
+                        <li>Integrated secure payment gateway solutions and user authentication systems</li>
+                        <li>Automated contact management and email campaign workflows</li>
+                        <li>Collaborated with marketing teams to produce visually consistent campaign materials</li>
+                        <li>Improved project efficiency by implementing a structured design workflow</li>
+                    </ul>
+                    <div class="experience-tech">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Micro Frontend</span>
+                        <span class="tech-tag">Payment Gateway</span>
+                        <span class="tech-tag">Authentication</span>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="experience-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <h3>Developer</h3>
+                            <h4>Desert Game Studio | Jun 2024 – Nov 2024</h4>
+                        </div>
+                        <div class="experience-date">Jun 2024 - Nov 2024</div>
+                    </div>
+                    <ul>
+                        <li>Improved website visibility through SEO best practices</li>
+                        <li>Led data migration from WordPress to MERN architecture while maintaining data integrity</li>
+                        <li>Built responsive and SEO-friendly marketing websites</li>
+                    </ul>
+                    <div class="experience-tech">
+                        <span class="tech-tag">MERN Stack</span>
+                        <span class="tech-tag">WordPress</span>
+                        <span class="tech-tag">SEO</span>
+                        <span class="tech-tag">Data Migration</span>
+                        <span class="tech-tag">Responsive Design</span>
+                    </div>
+                </div>
+
+                <!-- Experience 4 -->
+                <div class="experience-item experience-right" data-aos="fade-left" data-aos-delay="400">
+                    <div class="experience-header">
+                        <div class="experience-title">
+                            <h3>Junior Web Developer</h3>
+                            <h4>NASMAK Technologies | Aug 2023</h4>
+                        </div>
+                        <div class="experience-date">Aug 2023</div>
+                    </div>
+                    <ul>
+                        <li>Built e-commerce solutions with payment and inventory management systems</li>
+                        <li>Developed responsive user interfaces using modern CSS frameworks</li>
+                        <li>Participated in code reviews and technical documentation</li>
+                    </ul>
+                    <div class="experience-tech">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Bootstrap</span>
+                        <span class="tech-tag">E-commerce</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <!-- Projects Section - Complete with All Images and Filters -->
+<section id="projects" data-aos="fade-up">
+    <div class="container">
+        <div class="section-title">
+            <h2>Featured Projects</h2>
+            <p>Check out my latest work.</p>
+        </div>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all"><i class="fa-solid fa-grip"></i> All</button>
+            <button class="filter-btn" data-filter="featured"><i class="fa-solid fa-star"></i> Featured</button>
+            <button class="filter-btn" data-filter="healthcare"><i class="fa-solid fa-heart-pulse"></i> Healthcare</button>
+            <button class="filter-btn" data-filter="ecommerce"><i class="fa-solid fa-cart-shopping"></i> E-commerce</button>
+            <button class="filter-btn" data-filter="data"><i class="fa-solid fa-chart-line"></i> Data &amp; API</button>
+            <button class="filter-btn" data-filter="productivity"><i class="fa-solid fa-list-check"></i> Productivity</button>
+            <button class="filter-btn" data-filter="uiux"><i class="fa-solid fa-palette"></i> UI/UX</button>
+        </div>
+
+        <div class="row g-4 projects-grid" id="projectsGrid">
+            
+            <!-- ====== FEATURED PROJECTS ====== -->
+            
+            <!-- Project 1: AI Mental Health Companion - Healthcare + Featured -->
+            <div class="col-lg-4 col-md-6" data-aos="flip-up" data-aos-delay="100">
+                <div class="project-card featured-card" data-project="7" data-category="featured healthcare" data-featured="true">
+                    <div class="project-thumb">
+                        <img src="./assets/moodsync.png" alt="AI Mental Health Companion" loading="lazy" />
+                        <span class="project-cat">Featured</span>
+                        <span class="project-cat health-tag">Healthcare</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🧠 AI Mental Health Companion</h3>
+                        <p>Mood Tracking &amp; Wellness Platform</p>
+                    </div>
+                    <div class="project-body">
+                        <p>AI-powered mental health and mood tracking companion that helps users monitor emotional well-being with personalized insights, guided exercises, and intelligent mood pattern recognition.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PhP</span>
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">MySql</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">AI/ML</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="7">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Intelligent Nurturing - Healthcare + Featured -->
+            <div class="col-lg-4 col-md-6" data-aos="flip-up" data-aos-delay="200">
+                <div class="project-card featured-card" data-project="8" data-category="featured healthcare" data-featured="true">
+                    <div class="project-thumb">
+                        <img src="./assets/inter.png" alt="Intelligent Nurturing Hospital Management" loading="lazy" />
+                        <span class="project-cat">Featured</span>
+                        <span class="project-cat health-tag">Healthcare</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🏥 Intelligent Nurturing</h3>
+                        <p>Hospital Management System</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A comprehensive hospital management platform streamlining patient records, appointment scheduling, billing, and staff coordination — improving operational efficiency and patient care delivery.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Express.js</span>
+                            <span class="tech-tag">JWT Auth</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="8">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: E-Shop - E-Commerce + Featured -->
+            <div class="col-lg-4 col-md-6" data-aos="flip-up" data-aos-delay="300">
+                <div class="project-card featured-card" data-project="1" data-category="featured ecommerce" data-featured="true">
+                    <div class="project-thumb">
+                        <img src="./assets/e-com.png" alt="E-Shop storefront" loading="lazy" />
+                        <span class="project-cat">Featured</span>
+                        <span class="project-cat ecom-tag">E-Commerce</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🛍️ E-Shop</h3>
+                        <p>E-commerce Platform</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A category-tagged storefront with live filtering, a persistent cart and running budget tracking — so shoppers always know what they're spending.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="1">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+ <!-- Project 9: AI Interview Simulator - AI/Productivity -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="9" data-category="data productivity" data-aos="flip-up" data-aos-delay="400">
+                    <div class="project-thumb">
+                        <img src="./assets/ai-interview-simulator.png" alt="AI Interview Simulator practice screen" loading="lazy" />
+                        <span class="project-cat">AI &amp; Productivity</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🎤 AI Interview Simulator</h3>
+                        <p>InterviewAI – Smart Interview Practice Platform</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A mock-interview practice tool that generates role-specific questions, times each answer and gives instant feedback so candidates can rehearse before the real thing.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">AI/ML</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="9">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- ====== HIDDEN PROJECTS ====== -->
+            
+            <!-- Project 4: TaskFlow - Productivity -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="2" data-category="productivity" data-aos="flip-up" data-aos-delay="100">
+                    <div class="project-thumb">
+                        <img src="./assets/task.png" alt="TaskFlow dashboard" loading="lazy" />
+                        <span class="project-cat">Productivity</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>✅ TaskFlow</h3>
+                        <p>Task Management</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A gamified task dashboard with XP/levels, priority tags and due-date tracking across 150+ tasks and six categories.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="2">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: WeatherCast - Data & API -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="3" data-category="data" data-aos="flip-up" data-aos-delay="200">
+                    <div class="project-thumb">
+                        <img src="./assets/weather.png" alt="WeatherCast dashboard" loading="lazy" />
+                        <span class="project-cat">Data &amp; API</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🌤️ WeatherCast</h3>
+                        <p>Weather App</p>
+                    </div>
+                    <div class="project-body">
+                        <p>Live conditions, a 5-day forecast and an interactive map, rebuilt to stay smooth and responsive on every screen size.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="3">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: WhatsApp UI - UI/UX -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="4" data-category="uiux" data-aos="flip-up" data-aos-delay="300">
+                    <div class="project-thumb">
+                        <img src="./assets/whatsapp.png" alt="WhatsApp UI clone" loading="lazy" />
+                        <span class="project-cat">UI/UX</span>
+                    </div>
+                    <div class="project-header">
+                        <h3><i class="fa-brands fa-whatsapp"></i> WhatsApp UI</h3>
+                        <p>Chat Frontend Clone</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A pixel-accurate recreation of WhatsApp Web's QR login and chat interface, built to demonstrate UI fidelity and motion.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="4">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 7: CryptoPulse - Data & API -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="5" data-category="data" data-aos="flip-up" data-aos-delay="400">
+                    <div class="project-thumb">
+                        <img src="./assets/CryptoPulse.png" alt="CryptoPulse dashboard" loading="lazy" />
+                        <span class="project-cat">Data &amp; API</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>📊 CryptoPulse</h3>
+                        <p>Crypto Dashboard</p>
+                    </div>
+                    <div class="project-body">
+                        <p>Real-time prices, an interactive candlestick chart, a portfolio tracker and configurable alerts in one dashboard.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="5">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8: Presentation Format - Productivity -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="6" data-category="productivity" data-aos="flip-up" data-aos-delay="500">
+                    <div class="project-thumb">
+                        <img src="./assets/ppt.png" alt="Presentation tool" loading="lazy" />
+                        <span class="project-cat">Productivity</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>📱 Presentation Format</h3>
+                        <p>Slide &amp; Session Tool</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A browser-based slide viewer with a live-session mode built for classroom and corporate project presentations alike.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="6">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 10: Design System UI Kit - UI/UX -->
+            <div class="col-lg-4 col-md-6 hidden-project">
+                <div class="project-card" data-project="10" data-category="uiux" data-aos="flip-up" data-aos-delay="600">
+                    <div class="project-thumb">
+                        <img src="./assets/project-10.svg" alt="Design System UI Kit component library" loading="lazy" />
+                        <span class="project-cat">UI/UX</span>
+                    </div>
+                    <div class="project-header">
+                        <h3>🎨 Design System UI Kit</h3>
+                        <p>Reusable Component Library</p>
+                    </div>
+                    <div class="project-body">
+                        <p>A cohesive component library — buttons, cards, forms and color/type tokens — built to keep every project visually consistent and easy to extend.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Design Tokens</span>
+                        </div>
+                        <div class="project-actions">
+                            <button class="btn primary view-project" data-project="10">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- See All Container -->
+            <div class="col-12 see-all-container" id="seeAllContainer">
+                <button class="btn see-all-btn" id="seeAllBtn">
+                    <i class="fa-solid fa-eye"></i> See All Projects
+                    <span class="badge" id="hiddenCount">+5</span>
+                </button>
+                <button class="btn see-all-btn" id="showLessBtn" style="display: none;">
+                    <i class="fa-solid fa-eye-slash"></i> Show Less
+                </button>
+            </div>
+
+        </div>
+
+        <p class="projects-empty" id="projectsEmpty" style="display:none">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>No projects in this category yet — check back soon.</span>
+        </p>
+    </div>
+</section>
+
+<!-- Contact Section - Refined Compact Layout -->
+<section id="contact" data-aos="fade-up">
+    <div class="container">
+        <div class="section-title">
+            <h2>Let's Work Together</h2>
+            <p>Have a project in mind? Let's discuss!</p>
+        </div>
+        <div class="contact-wrapper">
+            <!-- Left Side - Contact Info -->
+            <div class="contact-left" data-aos="fade-right">
+                <div class="contact-left-header">
+                    <h2>Get In Touch</h2>
+                    <p>I'm always open to new opportunities.</p>
+                </div>
+                
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>raheelshakeel953@gmail.com</p>
+                            <button class="copy-btn" onclick="copyToClipboard('raheelshakeel953@gmail.com')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <p>+92 314 7473680</p>
+                            <a href="tel:+923147473680" class="call-btn">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>Lahore, Pakistan</p>
+                            <a href="https://maps.google.com/?q=Lahore,Pakistan" target="_blank" class="map-btn">
+                                <i class="fas fa-map-pin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="availability">
+                    <div class="availability-item">
+                        <span class="status-dot available"></span>
+                        <span>Available for work</span>
+                    </div>
+                    <div class="availability-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Response within 24h</span>
+                    </div>
+                    <div class="availability-item">
+                        <i class="fas fa-globe"></i>
+                        <span>GMT+5 (PKT)</span>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <a href="https://linkedin.com/in/raheel-shakeel-rana-509824266/" target="_blank" class="social-link linkedin">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/raheelshakeel953-a11y" target="_blank" class="social-link github">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" class="social-link twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side - Contact Form -->
+            <div class="contact-right" data-aos="fade-left">
+                <div class="form-header">
+                    <h2>Send a Message</h2>
+                    <p>Fill in the form below.</p>
+                </div>
+                
+                <form id="contactForm" action="https://formsubmit.co/raheelshakeel953@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_template" value="table" />
+                    <input type="hidden" name="_subject" value="New Portfolio Message" />
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required />
+                            <div class="error-msg" id="nameError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-envelope"></i> Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="your@email.com" required />
+                            <div class="error-msg" id="emailError"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+92 XXX XXXXXXX" />
+                            <div class="error-msg" id="phoneError"></div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-tag"></i> Subject <span class="required">*</span></label>
+                            <select id="subject" name="subject" class="form-control" required>
+                                <option value="">Select</option>
+                                <option value="Project Inquiry">📁 Project</option>
+                                <option value="Freelance Work">💼 Freelance</option>
+                                <option value="Collaboration">🤝 Collaborate</option>
+                                <option value="Job Opportunity">🎯 Job</option>
+                            </select>
+                            <div class="error-msg" id="subjectError"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label><i class="fas fa-comment"></i> Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" class="form-control" rows="4" placeholder="Tell me about your project..." required></textarea>
+                        <div class="char-count" id="charCount">0 / 500</div>
+                        <div class="error-msg" id="messageError"></div>
+                    </div>
+
+                    <div id="formStatus" class="form-status" style="display:none"></div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn primary submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send
+                            <span class="btn-loading" style="display:none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+                    </div>
+                    
+                    <p class="form-footer">
+                        <i class="fas fa-lock"></i> Your info is safe
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Footer - Advanced Modern Design -->
+<footer>
+    <div class="container">
+        <!-- Footer Top - Brand & Newsletter -->
+        <div class="footer-top">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <a href="#home" class="logo-link">
+                                <div class="logo-icon small">
+                                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="100" height="100" rx="24" fill="url(#footerLogoGrad)" />
+                                        <text x="50" y="68" font-size="48" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-weight="900">MR</text>
+                                        <defs>
+                                            <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="100" y2="100">
+                                                <stop offset="0%" stop-color="#00d4ff" />
+                                                <stop offset="100%" stop-color="#7c3aed" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <div class="logo-ring"></div>
+                                </div>
+                            </a>
+                            <div class="logo-text">Muhammad Raheel Shakeel</div>
+                        </div>
+                        <p class="brand-desc">Frontend Developer creating amazing digital experiences with modern web technologies.</p>
+                        <div class="footer-social">
+                            <a href="https://linkedin.com/in/raheel-shakeel-rana-509824266/" target="_blank" aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/muhammadraheelshakeel55" target="_blank" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                                <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                            <a href="https://youtube.com/" target="_blank" aria-label="YouTube">
+                                <i class="fa-brands fa-youtube"></i>
+                            </a>
+                            <a href="mailto:raheelshakeel953@gmail.com" aria-label="Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-newsletter">
+                        <h4><i class="fa-regular fa-bell"></i> Subscribe to Newsletter</h4>
+                        <p>Get the latest updates on my projects and tech insights.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" required />
+                                <button type="submit" class="btn primary">
+                                    <i class="fa-solid fa-paper-plane"></i> Subscribe
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="8" data-suffix="+">3+ </span>
+                            <span class="stat-label"> live Projects </span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="12" data-suffix="+">6+</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="100" data-suffix="%">99%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Middle - Links -->
+        <div class="footer-middle">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 footer-column">
+                    <h3><i class="fa-regular fa-compass"></i> Quick Links</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+                        <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+                        <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
+                        <li><a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+                        <li><a href="#projects"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-column">
+                    <h3><i class="fa-regular fa-folder"></i> Featured Projects</h3>
+                    <ul>
+                        <li><a href="#" data-project="7"><i class="fa-solid fa-brain"></i> AI Mental Health Companion</a></li>
+                        <li><a href="#" data-project="8"><i class="fa-solid fa-hospital"></i> Intelligent Nurturing</a></li>
+                        <li><a href="#" data-project="1"><i class="fa-solid fa-store"></i> E-Shop</a></li>
+                        <li><a href="#" data-project="2"><i class="fa-solid fa-list-check"></i> TaskFlow</a></li>
+                        <li><a href="#" data-project="3"><i class="fa-solid fa-cloud-sun"></i> WeatherCast</a></li>
+                        <li><a href="#" data-project="5"><i class="fa-solid fa-chart-line"></i> CryptoPulse</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-column">
+                    <h3><i class="fa-regular fa-clock"></i> Services</h3>
+                    <ul>
+                        <li><a href="#contact"><i class="fa-solid fa-laptop-code"></i> Frontend Development</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-server"></i> Backend Development</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-plug"></i> API Development</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-database"></i> Database Management</a></li>
+                        <li><a href="#contact"><i class="fa-solid fa-rocket"></i> Performance Optimization</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-column">
+                    <h3><i class="fa-regular fa-address-card"></i> Contact Info</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Lahore, Pakistan</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+923147473680">+92 314 7473680/ 322 7277423</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:raheelshakeel953@gmail.com">raheelshakeel953@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Available 24/7</span>
+                        </li>
+                    </ul>
+                    <div class="footer-badges">
+                        <span class="badge"><i class="fa-solid fa-check-circle"></i> Available for Work</span>
+                        <span class="badge"><i class="fa-solid fa-clock"></i> Fast Response</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">
+                        © <span id="footerYear">2025</span> Muhammad Raheel Shakeel. 
+                        All rights reserved. Made with <i class="fa-solid fa-heart" style="color: #ef4444;"></i> 
+                        in Lahore, Pakistan.
+                    </p>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-bottom-links">
+                        <a href="#"><i class="fa-regular fa-file-lines"></i> Privacy Policy</a>
+                        <a href="#"><i class="fa-regular fa-file-lines"></i> Terms of Service</a>
+                        <a href="#" id="backToTop"><i class="fa-solid fa-arrow-up"></i> Back to Top</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot-toggle" id="chatbotToggle">
+        <span class="chatbot-pulse-ring"></span>
+        <span class="chatbot-pulse-ring delay"></span>
+        <i class="fas fa-robot"></i>
+        <span class="chatbot-online-dot" aria-hidden="true"></span>
+        <span class="chatbot-unread-badge" id="chatbotUnreadBadge">1</span>
+    </div>
+    <div class="chatbot-modal" id="chatbotModal">
+        <div class="chatbot-header"><h3><i class="fas fa-robot"></i> AI Assistant</h3><button class="chatbot-close" id="chatbotClose">&times;</button></div>
+        <div class="chatbot-messages" id="chatbotMessages"><div class="message bot">Hi! How can I help you?</div></div>
+        <div class="chatbot-input"><input type="text" id="chatbotInput" placeholder="Type your message..." /><button id="chatbotSend"><i class="fas fa-paper-plane"></i></button></div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#0d1330"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="700" height="420" rx="0"/>
+    </clipPath>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M 34 0 L 0 0 0 34" fill="none" stroke="#0ea5e9" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="700" height="420" fill="url(#bgGrad)"/>
+    <rect width="700" height="420" fill="url(#grid)"/>
+    <circle cx="90" cy="70" r="190" fill="url(#blob1)"/>
+    <circle cx="620" cy="360" r="210" fill="url(#blob2)"/>
+
+    <!-- app window mockup -->
+    <g transform="translate(150,45)">
+      <rect x="0" y="0" width="400" height="330" rx="22" fill="#ffffff" opacity="0.98"/>
+      <!-- sidebar -->
+      <rect x="0" y="0" width="108" height="330" rx="22" fill="#0e1830"/>
+      <rect x="0" y="0" width="54" height="330" fill="#0e1830"/>
+      <rect x="26" y="34" width="56" height="10" rx="5" fill="url(#accentGrad)"/>
+      <rect x="26" y="66" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.55"/>
+      <rect x="26" y="90" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.4"/>
+      <rect x="26" y="114" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.4"/>
+      <rect x="26" y="138" width="56" height="8" rx="4" fill="#5b6b8f" opacity="0.25"/>
+      
+  <circle cx="188" cy="76" r="30" fill="url(#accentGrad)" opacity="0.9"/>
+  <ellipse cx="230" cy="98" rx="46" ry="26" fill="#eef2ff"/>
+  <ellipse cx="204" cy="92" rx="30" ry="20" fill="#eef2ff"/>
+  <text x="130" y="160" font-family="Arial" font-size="34" font-weight="700" fill="#1a2140">24°</text>
+  <text x="130" y="180" font-family="Arial" font-size="12" fill="#8792b8">Partly cloudy · Lahore</text>
+  <g font-family="Arial" font-size="10" fill="#4a5b95">
+    <g transform="translate(130,206)">
+      <rect x="0" y="0" width="52" height="66" rx="10" fill="#f4f6ff"/>
+      <text x="26" y="16" text-anchor="middle">Mon</text>
+      <circle cx="26" cy="34" r="9" fill="url(#accentGrad)"/>
+      <text x="26" y="58" text-anchor="middle" fill="#1a2140" font-weight="700">23°</text>
+    </g>
+    <g transform="translate(192,206)">
+      <rect x="0" y="0" width="52" height="66" rx="10" fill="#f4f6ff"/>
+      <text x="26" y="16" text-anchor="middle">Tue</text>
+      <circle cx="26" cy="34" r="9" fill="url(#accentGrad)" opacity="0.7"/>
+      <text x="26" y="58" text-anchor="middle" fill="#1a2140" font-weight="700">25°</text>
+    </g>
+    <g transform="translate(254,206)">
+      <rect x="0" y="0" width="52" height="66" rx="10" fill="#f4f6ff"/>
+      <text x="26" y="16" text-anchor="middle">Wed</text>
+      <circle cx="26" cy="34" r="9" fill="url(#accentGrad)" opacity="0.5"/>
+      <text x="26" y="58" text-anchor="middle" fill="#1a2140" font-weight="700">21°</text>
+    </g>
+    <g transform="translate(316,206)">
+      <rect x="0" y="0" width="52" height="66" rx="10" fill="#f4f6ff"/>
+      <text x="26" y="16" text-anchor="middle">Thu</text>
+      <circle cx="26" cy="34" r="9" fill="url(#accentGrad)" opacity="0.35"/>
+      <text x="26" y="58" text-anchor="middle" fill="#1a2140" font-weight="700">22°</text>
+    </g>
+  </g>
+
+    </g>
+
+    <!-- floating icon chip -->
+    <g transform="translate(514,64)">
+      <circle cx="0" cy="0" r="30" fill="#0e1830" stroke="#0ea5e9" stroke-opacity="0.5"/>
+    </g>
+  </g>
+</svg>

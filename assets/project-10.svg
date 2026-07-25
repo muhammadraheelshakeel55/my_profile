@@ -1,0 +1,65 @@
+<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#0d1330"/>
+    </linearGradient>
+    <radialGradient id="blob10a" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob10b" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad10" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="700" height="420" fill="url(#bgGrad10)"/>
+  <circle cx="120" cy="80" r="160" fill="url(#blob10a)"/>
+  <circle cx="600" cy="360" r="180" fill="url(#blob10b)"/>
+
+  <!-- Style guide swatches -->
+  <g transform="translate(60,70)">
+    <rect width="150" height="150" rx="18" fill="#12183a" stroke="url(#accentGrad10)" stroke-width="2"/>
+    <circle cx="40" cy="40" r="18" fill="#a855f7"/>
+    <circle cx="90" cy="40" r="18" fill="#00d4ff"/>
+    <circle cx="40" cy="90" r="18" fill="#22d3ee"/>
+    <rect x="20" y="120" width="110" height="10" rx="5" fill="#3a4270"/>
+  </g>
+
+  <!-- Component card -->
+  <g transform="translate(250,60)">
+    <rect width="220" height="170" rx="20" fill="#12183a" stroke="url(#accentGrad10)" stroke-width="2"/>
+    <rect x="20" y="24" width="180" height="14" rx="7" fill="#4b5395"/>
+    <rect x="20" y="52" width="130" height="10" rx="5" fill="#2e355e"/>
+    <rect x="20" y="70" width="150" height="10" rx="5" fill="#2e355e"/>
+    <rect x="20" y="110" width="90" height="34" rx="17" fill="url(#accentGrad10)"/>
+    <rect x="120" y="110" width="80" height="34" rx="17" fill="none" stroke="#4b5395" stroke-width="2"/>
+  </g>
+
+  <!-- Typography/icon panel -->
+  <g transform="translate(500,60)">
+    <rect width="150" height="170" rx="18" fill="#12183a" stroke="url(#accentGrad10)" stroke-width="2"/>
+    <text x="20" y="55" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#e6e9ff">Aa</text>
+    <rect x="20" y="80" width="110" height="8" rx="4" fill="#3a4270"/>
+    <rect x="20" y="96" width="80" height="8" rx="4" fill="#3a4270"/>
+    <circle cx="35" cy="130" r="14" fill="none" stroke="#00d4ff" stroke-width="2"/>
+    <circle cx="75" cy="130" r="14" fill="none" stroke="#a855f7" stroke-width="2"/>
+    <circle cx="115" cy="130" r="14" fill="none" stroke="#22d3ee" stroke-width="2"/>
+  </g>
+
+  <!-- Grid / spacing guide -->
+  <g transform="translate(60,260)" opacity="0.9">
+    <rect width="590" height="110" rx="20" fill="#12183a" stroke="url(#accentGrad10)" stroke-width="2"/>
+    <rect x="24" y="24" width="120" height="62" rx="12" fill="#1b234a"/>
+    <rect x="156" y="24" width="120" height="62" rx="12" fill="#1b234a"/>
+    <rect x="288" y="24" width="120" height="62" rx="12" fill="#1b234a"/>
+    <rect x="420" y="24" width="146" height="62" rx="12" fill="url(#accentGrad10)" opacity="0.85"/>
+  </g>
+
+  <text x="60" y="40" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#e6e9ff">Design System UI Kit</text>
+</svg>
